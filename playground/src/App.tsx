@@ -1341,6 +1341,27 @@ export function App() {
                 </button>
               ))}
             </div>
+
+            <a
+              className="cat-sponsor"
+              href="https://paasta.cloud"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="حامی: Paasta"
+            >
+              <img
+                className="paasta-on-dark"
+                src="/sponsors/paasta-dark.png"
+                alt="Paasta"
+                loading="lazy"
+              />
+              <img
+                className="paasta-on-light"
+                src="/sponsors/paasta-light.png"
+                alt="Paasta"
+                loading="lazy"
+              />
+            </a>
           </aside>
         </div>
       ) : null}

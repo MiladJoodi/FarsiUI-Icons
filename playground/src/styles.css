@@ -585,6 +585,40 @@ a {
   opacity: 0.8;
 }
 
+.cat-sponsor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--bg-soft);
+  padding: 18px 14px;
+  line-height: 0;
+  transition: border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.cat-sponsor:hover {
+  border-color: var(--accent);
+}
+
+.cat-sponsor img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 38px;
+  object-fit: contain;
+}
+
+html[data-theme="light"] .cat-sponsor .paasta-on-dark {
+  display: none !important;
+}
+
+html:not([data-theme="light"]) .cat-sponsor .paasta-on-light {
+  display: none !important;
+}
+
 .gallery {
   min-width: 0;
   --icon-size: 28px;
