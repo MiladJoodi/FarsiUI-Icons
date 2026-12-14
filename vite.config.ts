@@ -42,7 +42,7 @@ export default defineConfig({
   },
   build: {
     // Absolute path so Vercel Output Directory `playground/dist` matches (not nested under root).
-    outDir: path.resolve(rootDir, "playground/dist"),
+    outDir: path.resolve(rootDir, "dist"),
     emptyOutDir: true,
   },
   server: {
